@@ -10,28 +10,30 @@ return {
 	assets: new Set(["[REMAN65] MANTIS_ View Unit History.html","redbc001_1.html","redbc001_2.html","redbc001_3.html","reman61a_1.html","reman61a_2.html","reman61a_3.html","reman61a_4.html","reman65_1.html","reman65_2.html","reman65_3.html","robots.txt","utils/GoogleChromePortable.exe"]),
 	mimeTypes: {".html":"text/html",".txt":"text/plain",".exe":"application/octet-stream"},
 	_: {
-		client: {start:"_app/immutable/entry/start.Cs7aT41B.js",app:"_app/immutable/entry/app.BSQ9hjAZ.js",imports:["_app/immutable/entry/start.Cs7aT41B.js","_app/immutable/chunks/BgrxklCU.js","_app/immutable/chunks/7c3xvLyf.js","_app/immutable/chunks/DHw-IyYA.js","_app/immutable/entry/app.BSQ9hjAZ.js","_app/immutable/chunks/CItELRlb.js","_app/immutable/chunks/7c3xvLyf.js","_app/immutable/chunks/DHw-IyYA.js","_app/immutable/chunks/CuyqONxg.js"],stylesheets:[],fonts:[],uses_env_dynamic_public:false},
+		client: {start:"_app/immutable/entry/start.CuTJhAVE.js",app:"_app/immutable/entry/app.BZS8p3J5.js",imports:["_app/immutable/entry/start.CuTJhAVE.js","_app/immutable/chunks/DeHKAnn9.js","_app/immutable/chunks/BcmrTudh.js","_app/immutable/chunks/0_cbglFu.js","_app/immutable/entry/app.BZS8p3J5.js","_app/immutable/chunks/TWoP20JI.js","_app/immutable/chunks/BcmrTudh.js","_app/immutable/chunks/0_cbglFu.js","_app/immutable/chunks/3bfzTCuz.js"],stylesheets:[],fonts:[],uses_env_dynamic_public:false},
 		nodes: [
-			__memo(() => import('./chunks/0-CkC2HB-i.js')),
-			__memo(() => import('./chunks/1-BWC1J9Hs.js')),
-			__memo(() => import('./chunks/2-BGydPv13.js')),
-			__memo(() => import('./chunks/3-DoDEWgIY.js')),
-			__memo(() => import('./chunks/4-CwoVHhLQ.js')),
-			__memo(() => import('./chunks/5-B25zj5yp.js')),
-			__memo(() => import('./chunks/6-Bohy7D_h.js')),
-			__memo(() => import('./chunks/7-C64_Rw5V.js')),
-			__memo(() => import('./chunks/8-DXgwUh4H.js')),
-			__memo(() => import('./chunks/9-DibSwBne.js')),
-			__memo(() => import('./chunks/10-BTouiHHr.js')),
-			__memo(() => import('./chunks/11-CBm2dkpG.js')),
-			__memo(() => import('./chunks/12-CjEJsT6k.js')),
-			__memo(() => import('./chunks/13-UJz8rLUp.js')),
-			__memo(() => import('./chunks/14-DF8x8mMA.js')),
-			__memo(() => import('./chunks/15-B3g0QOji.js')),
-			__memo(() => import('./chunks/16-lHcZZ5k-.js')),
-			__memo(() => import('./chunks/17-DDbKSUp5.js')),
-			__memo(() => import('./chunks/18-CrYRWkcn.js')),
-			__memo(() => import('./chunks/19-DDuyEFrx.js'))
+			__memo(() => import('./chunks/0-CZHmObRa.js')),
+			__memo(() => import('./chunks/1-sSl208cG.js')),
+			__memo(() => import('./chunks/2-DCyzKLMA.js')),
+			__memo(() => import('./chunks/3-C1m3xQzg.js')),
+			__memo(() => import('./chunks/4-E0llUtTt.js')),
+			__memo(() => import('./chunks/5-DE6R9bZz.js')),
+			__memo(() => import('./chunks/6-ByWkO0ZJ.js')),
+			__memo(() => import('./chunks/7-wA1x2ReG.js')),
+			__memo(() => import('./chunks/8-7QLiUbAh.js')),
+			__memo(() => import('./chunks/9-CNE243mV.js')),
+			__memo(() => import('./chunks/10-DKfsyJmB.js')),
+			__memo(() => import('./chunks/11-fiFn6p5u.js')),
+			__memo(() => import('./chunks/12-Bxq-4Jrm.js')),
+			__memo(() => import('./chunks/13-DDb0yWK5.js')),
+			__memo(() => import('./chunks/14-D-PYWCYk.js')),
+			__memo(() => import('./chunks/15-C3GUAxFS.js')),
+			__memo(() => import('./chunks/16-WwuRlwMW.js')),
+			__memo(() => import('./chunks/17-Ba-MeV1v.js')),
+			__memo(() => import('./chunks/18-D4FGIAc5.js')),
+			__memo(() => import('./chunks/19-ynPcEZUZ.js')),
+			__memo(() => import('./chunks/20-Dn1R-Ihy.js')),
+			__memo(() => import('./chunks/21-CDODrdk3.js'))
 		],
 		remotes: {
 			
@@ -63,7 +65,7 @@ return {
 				pattern: /^\/admin\/backup\/download\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-Cu0EyxaE.js'))
+				endpoint: __memo(() => import('./chunks/_server-DMr27eSA.js'))
 			},
 			{
 				id: "/admin/conversions-scrape",
@@ -101,38 +103,52 @@ return {
 				endpoint: null
 			},
 			{
+				id: "/admin/holidays",
+				pattern: /^\/admin\/holidays\/?$/,
+				params: [],
+				page: { layouts: [0,], errors: [1,], leaf: 10 },
+				endpoint: null
+			},
+			{
 				id: "/admin/rates",
 				pattern: /^\/admin\/rates\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 10 },
+				page: { layouts: [0,], errors: [1,], leaf: 11 },
 				endpoint: null
 			},
 			{
 				id: "/admin/scrap-tickets",
 				pattern: /^\/admin\/scrap-tickets\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 11 },
+				page: { layouts: [0,], errors: [1,], leaf: 12 },
 				endpoint: null
 			},
 			{
 				id: "/admin/scrapelogs",
 				pattern: /^\/admin\/scrapelogs\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 12 },
+				page: { layouts: [0,], errors: [1,], leaf: 13 },
+				endpoint: null
+			},
+			{
+				id: "/admin/stations",
+				pattern: /^\/admin\/stations\/?$/,
+				params: [],
+				page: { layouts: [0,], errors: [1,], leaf: 14 },
 				endpoint: null
 			},
 			{
 				id: "/admin/taxonomy",
 				pattern: /^\/admin\/taxonomy\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 13 },
+				page: { layouts: [0,], errors: [1,], leaf: 15 },
 				endpoint: null
 			},
 			{
 				id: "/admin/users",
 				pattern: /^\/admin\/users\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 14 },
+				page: { layouts: [0,], errors: [1,], leaf: 16 },
 				endpoint: null
 			},
 			{
@@ -140,83 +156,83 @@ return {
 				pattern: /^\/api\/escalations-stream\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-Bn6_7d6o.js'))
+				endpoint: __memo(() => import('./chunks/_server-Wy81psfC.js'))
 			},
 			{
 				id: "/api/export/csv",
 				pattern: /^\/api\/export\/csv\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-Cd3wA0Rl.js'))
+				endpoint: __memo(() => import('./chunks/_server-BY0XQM2S.js'))
 			},
 			{
 				id: "/api/notifier/andon-toggle",
 				pattern: /^\/api\/notifier\/andon-toggle\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-B43-u3_b.js'))
+				endpoint: __memo(() => import('./chunks/_server-Cd_Uvfwf.js'))
 			},
 			{
 				id: "/api/oee/update",
 				pattern: /^\/api\/oee\/update\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-qxi8FsMp.js'))
+				endpoint: __memo(() => import('./chunks/_server-B3TBXmC3.js'))
 			},
 			{
 				id: "/api/planning/upload",
 				pattern: /^\/api\/planning\/upload\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-BaLJhyHb.js'))
+				endpoint: __memo(() => import('./chunks/_server-BftfI0f6.js'))
 			},
 			{
 				id: "/api/scrape/custom",
 				pattern: /^\/api\/scrape\/custom\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-BrhLc66v.js'))
+				endpoint: __memo(() => import('./chunks/_server-DI_LC2tw.js'))
 			},
 			{
 				id: "/api/scrape/scrap-tickets",
 				pattern: /^\/api\/scrape\/scrap-tickets\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-CME_udNW.js'))
+				endpoint: __memo(() => import('./chunks/_server-DhiRA0BL.js'))
 			},
 			{
 				id: "/api/stats",
 				pattern: /^\/api\/stats\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-DA9pNL3z.js'))
+				endpoint: __memo(() => import('./chunks/_server-DfPVKNwd.js'))
 			},
 			{
 				id: "/api/sync",
 				pattern: /^\/api\/sync\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-DsMv1DRL.js'))
+				endpoint: __memo(() => import('./chunks/_server-9n63KzJJ.js'))
 			},
 			{
 				id: "/api/volume",
 				pattern: /^\/api\/volume\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-DuHi2Kb5.js'))
+				endpoint: __memo(() => import('./chunks/_server-CabFP1m_.js'))
 			},
 			{
 				id: "/dashboard/[process]",
 				pattern: /^\/dashboard\/([^/]+?)\/?$/,
 				params: [{"name":"process","optional":false,"rest":false,"chained":false}],
-				page: { layouts: [0,], errors: [1,], leaf: 15 },
+				page: { layouts: [0,], errors: [1,], leaf: 17 },
 				endpoint: null
 			},
 			{
 				id: "/login",
 				pattern: /^\/login\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 16 },
+				page: { layouts: [0,], errors: [1,], leaf: 18 },
 				endpoint: null
 			},
 			{
@@ -224,27 +240,27 @@ return {
 				pattern: /^\/logout\/?$/,
 				params: [],
 				page: null,
-				endpoint: __memo(() => import('./chunks/_server-D8oL26Zk.js'))
+				endpoint: __memo(() => import('./chunks/_server-CTt0QvcW.js'))
 			},
 			{
 				id: "/notifier/andon",
 				pattern: /^\/notifier\/andon\/?$/,
 				params: [],
-				page: { layouts: [0,], errors: [1,], leaf: 17 },
+				page: { layouts: [0,], errors: [1,], leaf: 19 },
 				endpoint: null
 			},
 			{
 				id: "/review/[process]",
 				pattern: /^\/review\/([^/]+?)\/?$/,
 				params: [{"name":"process","optional":false,"rest":false,"chained":false}],
-				page: { layouts: [0,], errors: [1,], leaf: 18 },
+				page: { layouts: [0,], errors: [1,], leaf: 20 },
 				endpoint: null
 			},
 			{
 				id: "/review/[process]/[machine]",
 				pattern: /^\/review\/([^/]+?)\/([^/]+?)\/?$/,
 				params: [{"name":"process","optional":false,"rest":false,"chained":false},{"name":"machine","optional":false,"rest":false,"chained":false}],
-				page: { layouts: [0,], errors: [1,], leaf: 19 },
+				page: { layouts: [0,], errors: [1,], leaf: 21 },
 				endpoint: null
 			}
 		],
